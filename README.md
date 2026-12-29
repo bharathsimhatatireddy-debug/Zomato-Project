@@ -29,7 +29,7 @@ Users can explore restaurant trends, compare different categories, and filter th
 
 ## 📸 Dashboard Preview
 
-![Zomato Restaurant Analysis Dashboard](Zomato_Dashboard.png)
+Zomato Restaurant Dashboard.png
 
 ---
 
