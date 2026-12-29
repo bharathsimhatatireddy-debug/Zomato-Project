@@ -170,18 +170,6 @@ I gained practical experience in transforming restaurant data into interactive v
 
 ---
 
-## 🙌 Feedback & Collaboration
-
-I'm continuously learning and improving my data analytics skills.
-
-Your feedback, suggestions, and recommendations are always welcome!
-
-If you find this project interesting:
-
-⭐ Star this repository  
-🍴 Fork this repository  
-💬 Share your feedback  
-🤝 Connect with me on LinkedIn
 
 **Thank you for visiting my project!**
 
